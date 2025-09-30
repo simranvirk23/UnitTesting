@@ -1,0 +1,11 @@
+package com.example.Unit.Testing;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class MathDemoApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(MathDemoApplication.class, args);
+    }
+}
